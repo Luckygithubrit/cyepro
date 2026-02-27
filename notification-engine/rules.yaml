@@ -1,0 +1,11 @@
+max_notifications_per_hour: 5
+cooldown_seconds: 60
+dedupe_ttl_seconds: 600
+
+urgent_event_types:
+  - SECURITY_ALERT
+  - PAYMENT_FAILURE
+
+low_priority_event_types:
+  - PROMOTION
+  - NEWSLETTER
